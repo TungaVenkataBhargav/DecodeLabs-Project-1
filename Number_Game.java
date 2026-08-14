@@ -1,5 +1,5 @@
 import java.util.*;
-
+// First project from Decode_labs
 public class Number_Game {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
